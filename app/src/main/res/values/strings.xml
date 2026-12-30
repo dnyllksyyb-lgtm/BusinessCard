@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">כרטיס ביקור</string>
+    <string name="screen1_title">SCREEN 1: CREATE CARD</string>
+    <string name="screen2_title">SCREEN 2: PREVIEW</string>
+    <string name="full_name">Full Name</string>
+    <string name="role_bio">Role / Bio</string>
+    <string name="radio_group">RadioGroup</string>
+    <string name="classic">Classic</string>
+    <string name="modern">Modern</string>
+    <string name="colorful">Colorful</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="create_card">CREATE CARD</string>
+    <string name="edit">EDIT</string>
+    <string name="status">STATUS</string>
+    <string name="active">ACTIVE</string>
+    <string name="avatar">avatar</string>
+    <string name="previous_avatar">previous avatar</string>
+    <string name="next_avatar">next avatar</string>
+    <string name="back">back</string>
+    <string name="default_role">Android Developer</string>
+    <string name="enter_name">נא למלא שם</string>
+</resources>

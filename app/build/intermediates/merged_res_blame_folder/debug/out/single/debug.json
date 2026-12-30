@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_ic_avatar_1.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/ic_avatar_1.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_card_classic.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_card_classic.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_ic_avatar_2.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/ic_avatar_2.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_field_dark.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_field_dark.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_card_modern.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_card_modern.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/layout_activity_preview.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/layout/activity_preview.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/layout_activity_main.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_arrow.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_arrow.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_badge.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_ic_arrow_left.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/ic_arrow_left.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_card_colorful.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_card_colorful.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_button.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_button.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_ic_avatar_3.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/ic_avatar_3.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_bg_field.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/bg_field.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_ic_avatar_4.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/ic_avatar_4.xml"
+    },
+    {
+        "merged": "com.example.businesscard.app-merged_res-8:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.example.businesscard.app-main-10:/drawable/ic_arrow_right.xml"
+    }
+]
